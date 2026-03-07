@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeira Página</title>
+</head>
+
+<body>
+    <header>
+        <div class="header">
+            <ul>
+                <a href="#htmlSection">
+                    <li>
+                        HTML
+                    </li>
+                </a>
+
+                <a href="#cssSection">
+                    <li>
+                        CSS
+                    </li>
+                </a>
+
+                <a href="#JavaScriptSection">
+                    <li>
+                        JavaScript
+                    </li>
+                </a>
+
+            </ul>
+        </div>
+    </header>
+
+    <main>
+
+        <div class="topImg">
+            <img class="topImgContent" src="https://blog.xpeducacao.com.br/wp-content/uploads/2022/08/o-que-e-html.png"
+                alt="imagem HTML">
+        </div>
+
+        <div class="title">
+            <h1 class="titleContent">Esta é uma página HTML</h1>
+        </div>
+
+        <div class="htmlSection" id="htmlSection">
+
+            <div class="htmlTitle">
+                <h2>O que é HTML?</h2>
+            </div>
+
+            <div class="htmlImg">
+                <img class="htmlImgContent" src="https://miro.medium.com/0*K1jXInoNSNWXqpg-" alt="imagem HTML">
+            </div>
+
+            <div class="htmlContent">
+                <p>
+                    HTML é a sigla para HyperText Markup Language,
+                    que em português significa Linguagem de Marcação de
+                    Hipertexto. É a linguagem padrão utilizada para criar e estruturar
+                    páginas web. O HTML é composto por uma série de elementos e
+                    tags que definem a estrutura e o conteúdo de uma página, como
+                    títulos, parágrafos, links, imagens e muito mais.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="cssSection" id="cssSection">
+
+            <div class="cssTitle">
+                <h2>O que é CSS?</h2>
+            </div>
+
+            <div class="cssImg">
+                <img class="cssImgContent" src="https://1000logos.net/wp-content/uploads/2020/09/CSS-Logo-2011.png"
+                    alt="imagem CSS">
+            </div>
+
+            <div class="cssContent">
+                <p>
+                    CSS é a sigla para Cascading Style Sheets,
+                    que em português significa Folhas de Estilo em Cascata.
+                    É uma linguagem de estilo utilizada para definir a apresentação
+                    visual de páginas web. O CSS permite controlar aspectos como
+                    cores, fontes, espaçamento e layout dos elementos HTML.
+                    tags que definem a estrutura e o conteúdo de uma página, como
+                    títulos, parágrafos, links, imagens e muito mais.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="JavaScriptSection" id="JavaScriptSection">
+
+            <div class="javascriptTitle">
+                <h2>O que é JavaScript?</h2>
+            </div>
+
+            <div class="javascriptImg">
+                <img class="javascriptImgContent"
+                    src="https://assets.pluhe.com/blog/small/JqxsAtj7G5bc4D8vfE5LKrGjLhm2dgYi7aRtEXBd.jpg"
+                    alt="imagem JavaScript">
+            </div>
+
+            <div class="javascriptContent">
+                <p>
+                    JavaScript é uma linguagem de programação amplamente utilizada
+                    para criar interatividade e dinamismo em páginas web. Com o JavaScript,
+                    é possível adicionar funcionalidades como validação de formulários, animações,
+                    manipulação de elementos HTML e muito mais. O JavaScript é executado no navegador do usuário,
+                    permitindo que as páginas web sejam mais interativas e responsivas.
+                </p>
+            </div>
+
+        </div>
+
+
+    </main>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            margin-bottom: 5vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .header {
+            width: 170vh;
+            background: #b30000;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 3vh;
+            border-radius: 20px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            display: flex;
+            width: 30%;
+            list-style: none;
+            justify-content: space-between;
+        }
+
+        li {
+            border: 1px solid white;
+            border-radius: 8px;
+            padding: 5px;
+            background: #ffff;
+        }
+
+        li:hover {
+            background: #bcbcbc;
+            border: 1px solid #0000;
+            box-shadow: 5px 5px 5px #00000039;
+        }
+
+        a {
+            color: #b30000;
+            text-decoration: none;
+        }
+
+
+        /*Main------------------------------------------------------------*/
+
+        .topImg {
+            width: 100%;
+            height: 50vh;
+            display: flex;
+            justify-content: center;
+        }
+
+        .topImgContent {
+            width: 170vh;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .title {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 8vh;
+        }
+
+        .titleContent {
+            font-size: 8vh;
+        }
+
+        .htmlSection,
+        .JavaScriptSection {
+            background: #b30000;
+            color: #ffff;
+            max-width: 100%;
+            padding: 5vh;
+            width: 170vh;
+            justify-self: center;
+            border-radius: 20px;
+        }
+
+        .cssSection {
+            max-width: 100%;
+            padding: 5vh;
+        }
+
+        .cssTitle,
+        .htmlTitle,
+        .javascriptTitle {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 4vh;
+        }
+
+        .htmlImg,
+        .cssImg,
+        .javascriptImg {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 5vh;
+        }
+
+        .htmlImgContent,
+        .cssImgContent,
+        .javascriptImgContent {
+            width: 35%;
+            height: auto;
+        }
+
+        .cssContent,
+        .htmlContent,
+        .javascriptContent {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 5vh;
+        }
+
+        p {
+            width: 50%;
+            font-size: 3vh;
+        }
+    </style>
+
+
+</body>
+
+</html>
